@@ -1,0 +1,26 @@
+# Flutter / Dart
+.dart_tool/
+.packages
+.pub-cache/
+build/
+.flutter-plugins
+.flutter-plugins-dependencies
+
+# Android / Gradle
+.gradle/
+**/local.properties
+**/.idea/
+**/*.iml
+**/captures/
+
+# Signing and secrets
+**/*.jks
+**/*.keystore
+**/key.properties
+.env
+.env.*
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
