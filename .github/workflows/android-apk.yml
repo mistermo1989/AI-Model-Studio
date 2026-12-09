@@ -26,6 +26,8 @@ jobs:
           cache: true
       - name: Generate Android project
         run: flutter create --platforms=android --org com.mistermo1989 .
+      - name: Remove generated sample test
+        run: rm -rf test
       - name: Resolve packages
         run: flutter pub get
       - name: Analyze
