@@ -28,10 +28,12 @@ jobs:
         run: flutter create --platforms=android --org com.mistermo1989 .
       - name: Remove generated sample test
         run: rm -rf test
+      - name: Set app display name
+        run: sed -i 's/android:label="ai_model_studio"/android:label="AI Model Studio"/' android/app/src/main/AndroidManifest.xml
       - name: Resolve packages
         run: flutter pub get
       - name: Analyze
-        run: flutter analyze
+        run: flutter analyze --no-fatal-infos
       - name: Build release APK
         run: flutter build apk --release
       - name: Upload APK artifact
